@@ -4,7 +4,8 @@ afshan khalil 55
 
 package stack;
 
-public class Stack {
+public class Stack
+ {
 
  public int[] stk=new int[10]; 
 
@@ -20,10 +21,12 @@ public Stack()
 
 
 public boolean isFull()
+
 {
 
    
  return this.top==10-1;
+
 }
 
 public boolean isEmpty()
@@ -64,12 +67,14 @@ public void display()
 
 {
     if(isEmpty()==true)
+
     {
 
         System.out.println("stack is empty");
     }
 
     else
+
     {
 
         System.out.println("\ndisplay the stack elements:");
@@ -97,7 +102,9 @@ public int pop(){
 
        
  System.out.print("stack is empty, not possible to pop any element");
+
     }
+
 
     else
 
@@ -118,6 +125,7 @@ public int pop(){
 
 }
 public static void main(String[] args)
+
 {
 
     Stack stkObj=new Stack();
